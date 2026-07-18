@@ -1,0 +1,19 @@
+node_modules/
+.env
+*.log
+npm-debug.log*
+
+# Runtime data
+backend/database/*.sqlite
+backend/database/*.sqlite-journal
+backend/database/*.sqlite-shm
+backend/database/*.sqlite-wal
+backend/database/*.db
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

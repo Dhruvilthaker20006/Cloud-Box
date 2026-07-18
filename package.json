@@ -1,0 +1,38 @@
+{
+  "name": "cloudbox",
+  "version": "1.0.0",
+  "description": "CloudBox - a Google Drive style cloud storage application built with Node.js, Express, SQLite, Multer and JWT authentication.",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "init:db": "node backend/database/init.js"
+  },
+  "keywords": [
+    "cloud-storage",
+    "google-drive",
+    "express",
+    "sqlite",
+    "jwt",
+    "multer",
+    "nodejs"
+  ],
+  "author": "Dhruvil Thaker",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^12.11.1",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.2.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
